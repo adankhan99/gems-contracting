@@ -1,0 +1,14 @@
+/* Project gallery images */
+.project-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;        /* 1/1, 16/9, 4/3 */
+    overflow: hidden;
+    border-radius: 6px;        
+}
+
+.project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* fills box without distortion */
+    display: block;
+}
