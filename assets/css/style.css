@@ -2700,19 +2700,32 @@ hr {
     background: none
 }
 
+/* Default = Desktop */
+.main-header .logo img {
+    width: 70%;
+    height: auto;
+}
+
+/* Hide small logo by default */
 .main-header .logo .small-logo {
-    display: none
+    display: none;
 }
 
-@media (max-width: 575px) {
+/* ===== Mobile ===== */
+@media (max-width: 767px) {
+
+    /* Show small logo only */
     .main-header .logo .small-logo {
-        display: unset
+        display: block;
     }
-}
 
-@media (max-width: 575px) {
     .main-header .logo .big-logo {
-        display: none
+        display: none;
+    }
+
+    /* Reduce logo size */
+    .main-header .logo img {
+        width: 45%;
     }
 }
 
@@ -3585,6 +3598,10 @@ hr {
     display: block
 }
 
+.count-area .count-clients .single-counter .count-number .counter::after {
+    content: "+";
+}
+
 .count-bg {
     background-size: cover;
     background-repeat: no-repeat
@@ -4347,6 +4364,8 @@ hr {
 }
 
 .footer-area .footer-logo {
+    width: 50%;
+    height: auto;
     margin-bottom: 30px
 }
 
